@@ -4,11 +4,11 @@
 
 # blue
 
-wolf, programmer, musician, artist, game dev, and web radio owner
+wolf, programmer, musician, artist, game dev, and owner of a web radio
 
-i make free, open-source stuff because i care about it a lot, not to sell something.
-mostly working on GalleVR, running a web radio, tinkering with game mods,
-and spending way too much time on the little things, because i care about user experience.
+i make free, open-source stuff because i care about it a lot, i'm not tryna sell anything lol
+I spend most of my time working on gallevr, running tripletail, messing with game modding.
+I like to spend lots of time on little details, because i care about user experience.
 
 <a href="https://blueberry.coffee/" title="heyo!"><img src="https://blueberry.coffee/static/button.png" alt="blueberry.coffee"></a>
 
@@ -19,7 +19,7 @@ and spending way too much time on the little things, because i care about user e
 
 <br><br>
 
-everything here is free, no catch. if you ever feel like lending me a coffee (i like coffee lol):
+everything here is free. if you ever feel like lending me a coffee (i like coffee lol):
 
 [![ko-fi](https://img.shields.io/badge/-buy%20me%20a%20coffee-%23FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/blueberrywolfi)
 
